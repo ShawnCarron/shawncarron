@@ -1,6 +1,6 @@
-# Sales Operations & Data Analytics | Data Governance & Quality | Turning Data into Decisions
+# Data Quality & Standards | Practical Data Governance | Sales Operations & BI | Founder, DataNorth Analytics
 
-Hi, I’m Shawn Carron — a Sales Operations & Data Analyst driven by data governance, standardization, and quality. I build trustworthy data foundations, align cross-functional KPIs, and turn messy operational data into decisions teams can rely on.
+Hi, I'm Shawn Carron. I focus on data quality, standardization, and practical data governance. In my day job in telecom sales operations and BI, I build and protect the reporting infrastructure leadership runs on, enforcing clear standards, ownership, and quality checks across commission pipelines, pricing, and executive analytics. Outside of that, I run DataNorth Analytics to help small and mid-sized businesses fix messy operational data at the source.
 
 ---
 
@@ -23,21 +23,7 @@ Hi, I’m Shawn Carron — a Sales Operations & Data Analyst driven by data gove
 | **Sales Operations** | Pipeline Optimization, Zoho, Quoter, Pipeline & KPI Dashboards |
 | **Governance & Quality** | Data Cataloging, Lineage Mapping, Business Glossaries, Standardization |
 
----
 
-## Featured Projects
-
-### 1. SMB Data Governance Catalog & SQL Schema Extractor
-*Excel (`XLOOKUP`, `COUNTIFS`) + SQL* — Built an 8-tab relational data governance framework to track business assets, upstream/downstream lineage, and PIPEDA privacy compliance, paired with automated `INFORMATION_SCHEMA` queries to extract database metadata and flag PII fields.  
-[View Project](https://github.com/ShawnCarron/dataAnalytics/tree/main/Data-Governance)
-
----
-
-### 2. Sales Funnel Conversion & Drop-Off Analysis
-*SQL (MySQL)* — Modeled event-based conversion rates over a rolling 30-day window using CTEs and conditional aggregation to evaluate traffic source performance and pinpoint stage-to-stage pipeline bottlenecks.  
-[View Project](https://github.com/ShawnCarron/dataAnalytics/tree/main/sales-funnel-sql)
-
----
 
 ## Let’s Connect
 - **Website:** https://datanorthanalytics.ca
