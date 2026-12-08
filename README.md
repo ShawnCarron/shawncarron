@@ -1,4 +1,4 @@
-# Sales Operations & Data Analyst | Data Governance & Quality | Turning Data into Decisions
+# Sales Operations & Data Analytics | Data Governance & Quality | Turning Data into Decisions
 
 Hi, I’m Shawn Carron — a Sales Operations & Data Analyst driven by data governance, standardization, and quality. I build trustworthy data foundations, align cross-functional KPIs, and turn messy operational data into decisions teams can rely on.
 
@@ -8,7 +8,7 @@ Hi, I’m Shawn Carron — a Sales Operations & Data Analyst driven by data gove
 - **Sales Operations Specialist** — improving pipeline workflows, pipeline visibility, and revenue performance tracking
 - **Data Governance & Quality** — defining business glossaries, mapping data lineage, and maintaining metric integrity across teams
 - **Data Storyteller** — translating raw operational data into clear, actionable business insights
-- **Toolbox** — SQL (MySQL, PostgreSQL), Excel, Power Query, Power BI, DAX, Tableau, R
+- **Toolbox** — SQL (MySQL, PostgreSQL), Excel, Power Query, Power BI, Tableau
 - **Collaboration** — bridging the gap between sales, finance, and technical teams to align on one source of truth
 
 ---
@@ -17,11 +17,11 @@ Hi, I’m Shawn Carron — a Sales Operations & Data Analyst driven by data gove
 
 | Category | Tools / Skills |
 | :--- | :--- |
-| **Data Analysis** | SQL, Excel, Power Query, R |
-| **Visualization & BI** | Power BI, DAX, Tableau, R (`ggplot2`) |
-| **Databases & Querying** | MySQL, PostgreSQL, `INFORMATION_SCHEMA` Metadata |
-| **Sales Operations** | CRM Optimization, Zoho, Quoter, Pipeline & KPI Dashboards |
-| **Governance & Quality** | Data Cataloging, Lineage Mapping, Business Glossaries, PIPEDA Compliance |
+| **Data Analysis** | SQL, Excel, Power Query |
+| **Visualization & BI** | Power BI, Tableau |
+| **Databases & Querying** | MySQL, PostgreSQL, Metadata |
+| **Sales Operations** | Pipeline Optimization, Zoho, Quoter, Pipeline & KPI Dashboards |
+| **Governance & Quality** | Data Cataloging, Lineage Mapping, Business Glossaries, Standardization |
 
 ---
 
