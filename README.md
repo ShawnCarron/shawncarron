@@ -1,6 +1,6 @@
 # Data Quality & Standards | Practical Data Governance | Sales Operations & BI | Founder, DataNorth Analytics
 
-Hi, I'm Shawn Carron. I focus on data quality, standardization, and practical data governance. In my day job in telecom sales operations and BI, I build and protect the reporting infrastructure leadership runs on, enforcing clear standards, ownership, and quality checks across commission pipelines, pricing, and executive analytics. Outside of that, I run DataNorth Analytics to help small and mid-sized businesses fix messy operational data at the source.
+Hi, I'm Shawn Carron. My passion is data quality, standardization, and practical data governance. I work in telecom in sales operations and business intelligence, where I build and protect the reporting infrastructure leadership runs on, enforcing clear standards, ownership, and quality checks across commission pipelines, pricing, and executive analytics. Outside of that, I run DataNorth Analytics to help small and mid-sized businesses fix messy operational data.
 
 ---
 
@@ -18,12 +18,12 @@ Hi, I'm Shawn Carron. I focus on data quality, standardization, and practical da
 | Category | Tools / Skills |
 | :--- | :--- |
 | **Data Analysis** | SQL, Excel, Power Query |
-| **Visualization & BI** | Power BI, Tableau |
-| **Databases & Querying** | MySQL, PostgreSQL, Metadata |
+| **Visualization & BI** | Power BI, Tableau | Excel
+| **Databases & Querying** | MySQL, PostgreSQL |
 | **Sales Operations** | Pipeline Optimization, Zoho, Quoter, Pipeline & KPI Dashboards |
 | **Governance & Quality** | Data Cataloging, Lineage Mapping, Business Glossaries, Standardization |
 
-
+---
 
 ## Let’s Connect
 - **Website:** https://datanorthanalytics.ca
